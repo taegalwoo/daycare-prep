@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://taegalwoo.github.io/daycare-prep/sitemap.xml
